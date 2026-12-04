@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "access": "public-summary",
   "canonicalUrl": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/project/status/",
-  "updatedAt": "2026-09-08",
+  "updatedAt": "2026-12-05",
   "build": {
-    "version": "1.0.1",
-    "number": "2",
+    "version": "1.0.2",
+    "number": "3",
     "nativePreflightCurrent": false
   },
   "review": {
@@ -69,16 +69,16 @@
       "previewCurrent": false,
       "captureEnvironment": "IOS_SIMULATOR",
       "technicalReview": "TECHNICAL VISUAL REVIEW",
-      "reviewedAt": "2026-09-06",
+      "reviewedAt": "2026-09-08",
       "recordedCompositions": 18,
-      "screenshotSetHash": "cf968366fdea413c",
+      "screenshotSetHash": "ef9c35403ba4abed",
       "shotsPerDevice": 9,
       "deviceClasses": 2,
       "totalCompositions": 18
     },
     "complianceAudit": {
       "status": "passed",
-      "auditedAt": "2026-09-08",
+      "auditedAt": "2026-12-04",
       "controlCount": 9,
       "passedControlCount": 9
     }

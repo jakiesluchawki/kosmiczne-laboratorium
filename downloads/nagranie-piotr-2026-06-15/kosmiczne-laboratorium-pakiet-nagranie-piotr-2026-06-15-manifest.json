@@ -22,7 +22,7 @@
   "release": {
     "status": "WAITING",
     "blockerCount": 2,
-    "buildFingerprint": "46a6d86d8152eae6b19294718dc4f961f34f4ef6f67f615c0f2de0d5d52a7ccc"
+    "buildFingerprint": "841b74faa8fb5f049374c27b7ac9f3723634c8cb9e75955f68c63397485cd382"
   },
   "privacy": {
     "containsPrivateAudio": false,
@@ -32,7 +32,7 @@
   },
   "generation": {
     "contractVersion": 1,
-    "inputHash": "3e27236c01882fd3e37769fcc2d9f08df7807c28e2cb2ffd3da1e881cffe166e"
+    "inputHash": "b7d019d7020f763e83b47614a069d5510edc108bba12f48576f9786f757dbf3a"
   },
   "files": [
     {
@@ -40,39 +40,39 @@
       "label": "Zacznij tutaj · HTML",
       "bytes": 11125,
       "size": "10.9 KB",
-      "sha256": "94070f4490affad8acb6f65174d32ce01993b87d144c9169f1e12749623fb547",
+      "sha256": "22dc2a67b8d82b63bb04ff8fee6225d437257428c5e3ccf93b798e63b798fa93",
       "url": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/downloads/nagranie-piotr-2026-06-15/index.html"
     },
     {
       "name": "kosmiczne-laboratorium-pakiet-nagranie-piotr-2026-06-15.pdf",
       "label": "Podsumowanie i linki · PDF",
-      "bytes": 483464,
-      "size": "472.1 KB",
-      "sha256": "1e68e8b179915a470ca28a1aa0c81f87fa29cdbaf9a845c76fd0efca00ade259",
+      "bytes": 483331,
+      "size": "472.0 KB",
+      "sha256": "2aef555af0d97261a37824b073c3c395b2b987e67be06eea1ba4c95184694011",
       "url": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/downloads/nagranie-piotr-2026-06-15/kosmiczne-laboratorium-pakiet-nagranie-piotr-2026-06-15.pdf"
     },
     {
       "name": "kosmiczne-laboratorium-pakiet-nagranie-piotr-2026-06-15.docx",
       "label": "Podsumowanie i linki · DOCX",
-      "bytes": 6810,
+      "bytes": 6812,
       "size": "6.7 KB",
-      "sha256": "274d8b3a16bf876dca0aade5ace4e49f9d5f77b57924b97c1dea5049eee09d12",
+      "sha256": "a91c2892fba65d9486964b218938d5141e105bc8474a03587498ac2d65ea75a9",
       "url": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/downloads/nagranie-piotr-2026-06-15/kosmiczne-laboratorium-pakiet-nagranie-piotr-2026-06-15.docx"
     },
     {
       "name": "Kosmiczne-laboratorium-scenariusz-Piotr-Makowski.pdf",
       "label": "Scenariusz Piotra · PDF",
-      "bytes": 231256,
-      "size": "225.8 KB",
-      "sha256": "d7fb0a239d989b4db4fc6b3c272c711ea26f0177e87200c930dbed6bedd8cfc2",
+      "bytes": 231123,
+      "size": "225.7 KB",
+      "sha256": "c2325902a325b627c72d60f7c2ea635e2d96ae6c82c7de98fcd59639d33fd936",
       "url": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/downloads/nagranie-piotr-2026-06-15/Kosmiczne-laboratorium-scenariusz-Piotr-Makowski.pdf"
     },
     {
       "name": "Zgoda-lektorska-Piotr-Makowski.pdf",
       "label": "Zgoda lektorska · PDF",
-      "bytes": 119433,
-      "size": "116.6 KB",
-      "sha256": "76de2f52a08b3ff67d7b59e6d62fb624f83e1a8e30d3ad9e96122391d3d320db",
+      "bytes": 119295,
+      "size": "116.5 KB",
+      "sha256": "8d62157c5693ba7c672d33715ec9a14efbec422709371368ab19805a969136c1",
       "url": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/downloads/nagranie-piotr-2026-06-15/Zgoda-lektorska-Piotr-Makowski.pdf"
     },
     {
@@ -80,7 +80,7 @@
       "label": "Scenariusz Piotra · DOCX",
       "bytes": 8337,
       "size": "8.1 KB",
-      "sha256": "0cfa3eae46bd2aa5ab7b41475d5264f60d7630b10ff939b8806c08a3ad36b484",
+      "sha256": "9618c3ec73b2d0c6fa81dae06dce8368e1bba6d0d10a3b1456269167fb6960a3",
       "url": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/downloads/nagranie-piotr-2026-06-15/Kosmiczne-laboratorium-scenariusz-Piotr-Makowski.docx"
     },
     {
@@ -96,7 +96,7 @@
       "label": "Karta sesji · DOCX",
       "bytes": 6293,
       "size": "6.1 KB",
-      "sha256": "6b043e1da9276c22370f807923e9078bd0c0880e220d4ea7c6875fed156f19d9",
+      "sha256": "0828931d3c23a8e7cbab63be9cf3aca0e7761eb634a943b77357cd4c4850aaf1",
       "url": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/downloads/nagranie-piotr-2026-06-15/Kosmiczne-laboratorium-karta-sesji-studyjnej.docx"
     },
     {
