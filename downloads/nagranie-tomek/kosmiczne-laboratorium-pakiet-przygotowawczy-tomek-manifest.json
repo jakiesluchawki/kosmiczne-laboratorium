@@ -22,7 +22,7 @@
   "release": {
     "status": "WAITING",
     "blockerCount": 2,
-    "buildFingerprint": "1a6ccec4c8bd5486ba387e776be0f5d6adcc39693694de536302fce8225c9637"
+    "buildFingerprint": "ee9c17d879446923419caec95b086ba9a4a0a4f58e90c7ad088d58a5d02e4aa3"
   },
   "privacy": {
     "containsPrivateAudio": false,
@@ -32,7 +32,7 @@
   },
   "generation": {
     "contractVersion": 1,
-    "inputHash": "b5968eac6c37ee63b464982c29d548c20af4c8861c35502f6b77b126cea433d5"
+    "inputHash": "fe3adc59e81922419ccf12060e2b37e0aab3a712dad3410e38a4cd3143dff0e1"
   },
   "files": [
     {
@@ -40,23 +40,23 @@
       "label": "Zacznij tutaj · HTML",
       "bytes": 11080,
       "size": "10.8 KB",
-      "sha256": "4ee4187da3e5c59c96c6b7d9a2400ab3bdbd46a6f0e47703d9e3dccc0cb3cf6c",
+      "sha256": "2eca43ea11350269e98e65c8cddfd76a7192b7b953ad9af69b8a82c668512ed8",
       "url": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/downloads/nagranie-tomek/index.html"
     },
     {
       "name": "kosmiczne-laboratorium-pakiet-przygotowawczy-tomek.pdf",
       "label": "Podsumowanie i linki · PDF",
-      "bytes": 482040,
-      "size": "470.7 KB",
-      "sha256": "e2d3c7fd1ea64eb2a1bda5ba2ea4cc50a71ec09b58afb2ef1f1f786872bb55a6",
+      "bytes": 482394,
+      "size": "471.1 KB",
+      "sha256": "7e4ac3b8ac14f47e83784a22a28bf3faf76b3e0d700fe572fb36f58dce3af7a1",
       "url": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/downloads/nagranie-tomek/kosmiczne-laboratorium-pakiet-przygotowawczy-tomek.pdf"
     },
     {
       "name": "kosmiczne-laboratorium-pakiet-przygotowawczy-tomek.docx",
       "label": "Podsumowanie i linki · DOCX",
-      "bytes": 6838,
+      "bytes": 6839,
       "size": "6.7 KB",
-      "sha256": "bc2b369d586ce3df4f1e449971ced587d494b9d2f94a6be45214a93401998e1f",
+      "sha256": "ec609304f6c6a578a669dc4a40e4c46c76d748805f5887b8c6d9e7a7257bd478",
       "url": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/downloads/nagranie-tomek/kosmiczne-laboratorium-pakiet-przygotowawczy-tomek.docx"
     },
     {
@@ -64,7 +64,7 @@
       "label": "Scenariusz Tomka · PDF",
       "bytes": 365903,
       "size": "357.3 KB",
-      "sha256": "4cd075aab562b17fdfb348f8b2e3a7544ec6f5aaea51fd75523ce2b8b6870227",
+      "sha256": "18b89525de505270a8fc0393b840eab909b92ef29a8d198af6e3408f56b3d2f8",
       "url": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/downloads/nagranie-tomek/Kosmiczne-laboratorium-scenariusz-Tomek-Miller.pdf"
     },
     {
@@ -72,7 +72,7 @@
       "label": "Zgoda lektorska · PDF",
       "bytes": 120081,
       "size": "117.3 KB",
-      "sha256": "daf80dcbe23a113ef171305b4e0d87a1b04061f0e23f0384761fb0784bbebbac",
+      "sha256": "f1097c8b7af48b87a08088c66dd708a3160e276554560454393e9c282d83adb2",
       "url": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/downloads/nagranie-tomek/Zgoda-lektorska-Tomek-Miller.pdf"
     },
     {
@@ -80,7 +80,7 @@
       "label": "Scenariusz Tomka · DOCX",
       "bytes": 14825,
       "size": "14.5 KB",
-      "sha256": "486d4a004be7ab1f6dcef7b97df407077dd4fdcc1b9fe7d222dadc83fb949481",
+      "sha256": "bb98cb4f42ba91f3daf24df230c45aff7c6876763938c40dafe783e653134592",
       "url": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/downloads/nagranie-tomek/Kosmiczne-laboratorium-scenariusz-Tomek-Miller.docx"
     },
     {
@@ -96,7 +96,7 @@
       "label": "Karta sesji · DOCX",
       "bytes": 6293,
       "size": "6.1 KB",
-      "sha256": "a3db1b105d09b82ecfe194ac02db8f79c09d22cdef95f363155c1f7439bf334f",
+      "sha256": "d424af6f761a905536ec82aff8667acdee6e76e5a68ae6007e467aacc27fb1d2",
       "url": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/downloads/nagranie-tomek/Kosmiczne-laboratorium-karta-sesji-studyjnej.docx"
     },
     {
