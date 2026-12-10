@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T12:04:54.922Z",
+  "generatedAt": "2026-12-10T22:58:21.912Z",
   "source": {
-    "app": "2e1ea7a6f335526db4337d6bfb196cee709ef3545d36ee13e40678ebfd519f0d",
-    "styles": "c018420e69bb3557dd72357e4012e08e4f6c54e36c2447dd3e352c40bb6479c4",
-    "applicationSource": "cd7795a1c8f29e9bc4d6a6686b249e5e3e466f979d0d493f88063ac9e2eb0221",
-    "applicationSourceFileCount": 136,
-    "visualAssets": "59849bcc3ee867aeb02164880ce407c78036ce078722d6c566a8b9fd0bf508d2",
-    "visualAssetCount": 66
+    "app": "630a5ca1679100a2c51399d237953630307cfe2ce3821973cd7e4e76feb2d465",
+    "styles": "f96bfc9a69f2dd08dfbdfd635bb9581de8cef5aa50f3e589b463afb87822cc7f",
+    "applicationSource": "1a6ccec4c8bd5486ba387e776be0f5d6adcc39693694de536302fce8225c9637",
+    "applicationSourceFileCount": 140,
+    "visualAssets": "f8ac9eeed35b34aa1e616a31b754dbfdfd57246965fd47da5be56d67ebc5c5f6",
+    "visualAssetCount": 85
   }
 }
