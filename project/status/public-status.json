@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "access": "public-summary",
   "canonicalUrl": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/project/status/",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-23",
   "build": {
-    "version": "1.1.0",
-    "number": "5",
+    "version": "1.2.0",
+    "number": "6",
     "nativePreflightCurrent": false
   },
   "review": {
@@ -16,7 +16,7 @@
   "narration": {
     "status": "LOCK",
     "scriptLocked": true,
-    "interludesApproved": true,
+    "interludesApproved": false,
     "cueCount": 121,
     "roles": {
       "piotr": 17,
@@ -38,8 +38,12 @@
   },
   "appStore": {
     "status": "WAITING",
-    "blockerCount": 2,
+    "blockerCount": 3,
     "blockers": [
+      {
+        "id": "interludes",
+        "label": "Plansze wejściowe Izy i przekazania Piotrowi czekają na akceptację."
+      },
       {
         "id": "technical",
         "label": "Techniczny preflight wydania wymaga odświeżenia."
@@ -78,7 +82,7 @@
     },
     "complianceAudit": {
       "status": "passed",
-      "auditedAt": "2026-12-11",
+      "auditedAt": "2026-12-23",
       "controlCount": 9,
       "passedControlCount": 9
     }
