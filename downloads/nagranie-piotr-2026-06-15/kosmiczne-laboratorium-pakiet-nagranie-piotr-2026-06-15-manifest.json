@@ -22,7 +22,7 @@
   "release": {
     "status": "WAITING",
     "blockerCount": 3,
-    "buildFingerprint": "9ecf13dc3551dee3da2378e4a626e6cc5349424498dcaae28f143905f42a76cb"
+    "buildFingerprint": "8ef3434a0c66e04fdd4d94a14968a38a3bc7a77c3f25df747fb8055549669a0a"
   },
   "privacy": {
     "containsPrivateAudio": false,
@@ -32,7 +32,7 @@
   },
   "generation": {
     "contractVersion": 1,
-    "inputHash": "df94cc4025523ecd323d4c97143371df5260cec01490a2ce1305c2705995420f"
+    "inputHash": "329c73f22b50561c3b03f7a11e5f255c18e58c125b2ca37fc4c955404533443b"
   },
   "files": [
     {
@@ -40,23 +40,23 @@
       "label": "Zacznij tutaj · HTML",
       "bytes": 11125,
       "size": "10.9 KB",
-      "sha256": "bdaca7fdeddebaa9ba338c40e23350d97b7af31b2001b6c44e8fe1187b21cdf2",
+      "sha256": "2111c4dc4a34b8eb58288385821a00701ae54cb1c6122e2ff454c363da9b9130",
       "url": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/downloads/nagranie-piotr-2026-06-15/index.html"
     },
     {
       "name": "kosmiczne-laboratorium-pakiet-nagranie-piotr-2026-06-15.pdf",
       "label": "Podsumowanie i linki · PDF",
-      "bytes": 485735,
-      "size": "474.4 KB",
-      "sha256": "d8a83d1e658f36cab3c24f8965148fdef97ec6aecf76bb1fda9fdff6bd94ab03",
+      "bytes": 485381,
+      "size": "474.0 KB",
+      "sha256": "0a5a350c593755bb913de35c8fb17f49dced864c761a6bd291aeb149f14bceb7",
       "url": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/downloads/nagranie-piotr-2026-06-15/kosmiczne-laboratorium-pakiet-nagranie-piotr-2026-06-15.pdf"
     },
     {
       "name": "kosmiczne-laboratorium-pakiet-nagranie-piotr-2026-06-15.docx",
       "label": "Podsumowanie i linki · DOCX",
-      "bytes": 6923,
+      "bytes": 6922,
       "size": "6.8 KB",
-      "sha256": "a8ce851bcf82567ffc509c862a658d9d382bc0c0294638a2cf344b9c60c2b50d",
+      "sha256": "5377e16d886ac233acf2c59d5c2d4f09d89b380e6412a278d81f5b2b461a8700",
       "url": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/downloads/nagranie-piotr-2026-06-15/kosmiczne-laboratorium-pakiet-nagranie-piotr-2026-06-15.docx"
     },
     {
@@ -64,7 +64,7 @@
       "label": "Scenariusz Piotra · PDF",
       "bytes": 231123,
       "size": "225.7 KB",
-      "sha256": "410e838a577131e3c9fedc6958d27fcad1f5b307eaf7db582e52fe78d346754c",
+      "sha256": "a538964371ab71ecaf65b51f8f0a2212c436b110b1a2d66229bb885180b502e2",
       "url": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/downloads/nagranie-piotr-2026-06-15/Kosmiczne-laboratorium-scenariusz-Piotr-Makowski.pdf"
     },
     {
@@ -72,7 +72,7 @@
       "label": "Zgoda lektorska · PDF",
       "bytes": 119295,
       "size": "116.5 KB",
-      "sha256": "f4fa701f76c00070a77fcdd85a5c4b7660d220ceda7daf0d2a4beab1dd53cc33",
+      "sha256": "6ec7e820669e8140a1daf0168162f9a871596cc04f8ab6f8d5071cacfce74f65",
       "url": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/downloads/nagranie-piotr-2026-06-15/Zgoda-lektorska-Piotr-Makowski.pdf"
     },
     {
@@ -80,7 +80,7 @@
       "label": "Scenariusz Piotra · DOCX",
       "bytes": 8337,
       "size": "8.1 KB",
-      "sha256": "560e09fc36e751cf22389d2b599ea153411a02d3d9be9895826a855d1f3ffc93",
+      "sha256": "9c086ba2c3468b221b15da0022e71ffef0d94c749f6712731836860c9d9db93a",
       "url": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/downloads/nagranie-piotr-2026-06-15/Kosmiczne-laboratorium-scenariusz-Piotr-Makowski.docx"
     },
     {
@@ -96,7 +96,7 @@
       "label": "Karta sesji · DOCX",
       "bytes": 6293,
       "size": "6.1 KB",
-      "sha256": "d07f5ca2b0fd466d2cfeb05bc59cc408a3c5933bca34689e1db3ae4604be2c83",
+      "sha256": "474f72b0357facb5559a540cc0ea4a02c3f97bdbfbcba5742237f15dc2bfb712",
       "url": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/downloads/nagranie-piotr-2026-06-15/Kosmiczne-laboratorium-karta-sesji-studyjnej.docx"
     },
     {
