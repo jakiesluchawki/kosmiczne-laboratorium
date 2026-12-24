@@ -82,7 +82,7 @@
     },
     "complianceAudit": {
       "status": "passed",
-      "auditedAt": "2026-12-23",
+      "auditedAt": "2026-12-24",
       "controlCount": 9,
       "passedControlCount": 9
     }
