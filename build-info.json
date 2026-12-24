@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T14:28:57.739Z",
+  "generatedAt": "2026-12-24T15:07:07.864Z",
   "source": {
     "app": "275473706adf5159d57c172a8d5948ff48072dcf34f0283d6e29b60db2d64529",
     "styles": "21e104f9446b56753684a9602c6187ea6ba42601c60f88c455a802a1e568e2d6",
-    "applicationSource": "60e1359d5b66db14e270bf41108b2899fd1e589fbb2a8a91c0b72e8e7032f3f4",
-    "applicationSourceFileCount": 368,
+    "applicationSource": "facf0a850472097e35ccc3ba5c110d68bb414a0c84af22176c2aacd0d80b524e",
+    "applicationSourceFileCount": 387,
     "visualAssets": "efb5c8673f328168543999440dc75dc3f44b8dea467986ff1c4aadc30ef682d2",
     "visualAssetCount": 120
   }
