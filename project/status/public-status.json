@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "access": "public-summary",
   "canonicalUrl": "https://jakiesluchawki.github.io/kosmiczne-laboratorium/project/status/",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "build": {
-    "version": "1.2.0",
-    "number": "6",
+    "version": "1.3.0",
+    "number": "7",
     "nativePreflightCurrent": false
   },
   "review": {
@@ -82,7 +82,7 @@
     },
     "complianceAudit": {
       "status": "passed",
-      "auditedAt": "2026-12-24",
+      "auditedAt": "2026-12-25",
       "controlCount": 9,
       "passedControlCount": 9
     }
